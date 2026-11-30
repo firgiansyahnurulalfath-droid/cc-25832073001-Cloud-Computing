@@ -25,3 +25,9 @@ Tanggal: 21-11-2026 | Lingkungan: VM Azure, https://oleholeh-garut.australiaeast
 - Uji bersamaan hanya dua permintaan; kapasitas dan p95 belum diukur (EV-08).
 - Idempotency key baru diuji lewat uji otomatis, belum di server asli.
 - Data kontak pelanggan uji dihapus dari database setelah pengujian.
+
+## Tambahan 30-11-2026: log tanpa data pelanggan
+- Log aplikasi diaktifkan pada level INFO; satu baris per pesanan: pesanan dibuat kode=OG-5GRJKY4Z total=25000 (tanpa nama dan kontak).
+- Pencarian nama dan nomor uji di log aplikasi (journalctl katalog.service) dan log Caddy: 0 hasil.
+- 10 uji otomatis tetap lolos setelah perubahan (10 passed).
+- Kebijakan retensi: docs/data-retention.md.

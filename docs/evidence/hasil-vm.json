@@ -1,0 +1,48 @@
+{
+  "waktu": "2026-11-29 18:10:36",
+  "url": "https://oleholeh-garut.australiaeast.cloudapp.azure.com",
+  "tahap": [
+    {
+      "pengguna_bersamaan": 1,
+      "durasi_detik": 60.1,
+      "jeda_antar_request_detik": 0.5,
+      "total_request": 117,
+      "request_per_detik": 1.95,
+      "gagal": 0,
+      "failure_rate_persen": 0.0,
+      "p50_detik": 0.013,
+      "p95_detik": 0.018,
+      "p99_detik": 0.023,
+      "maks_detik": 0.044,
+      "rata2_detik": 0.014
+    },
+    {
+      "pengguna_bersamaan": 5,
+      "durasi_detik": 60.4,
+      "jeda_antar_request_detik": 0.5,
+      "total_request": 585,
+      "request_per_detik": 9.68,
+      "gagal": 0,
+      "failure_rate_persen": 0.0,
+      "p50_detik": 0.015,
+      "p95_detik": 0.022,
+      "p99_detik": 0.031,
+      "maks_detik": 0.04,
+      "rata2_detik": 0.016
+    },
+    {
+      "pengguna_bersamaan": 10,
+      "durasi_detik": 60.4,
+      "jeda_antar_request_detik": 0.5,
+      "total_request": 1163,
+      "request_per_detik": 19.25,
+      "gagal": 0,
+      "failure_rate_persen": 0.0,
+      "p50_detik": 0.016,
+      "p95_detik": 0.027,
+      "p99_detik": 0.055,
+      "maks_detik": 0.185,
+      "rata2_detik": 0.018
+    }
+  ]
+}

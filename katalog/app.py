@@ -4,6 +4,7 @@ Flask + SQLite. Tanpa dependensi baru di luar requirements.txt M03.
 Rancangan mengikuti FR-01..FR-07 pada dokumen studi kelayakan.
 """
 import hashlib
+import logging
 import hmac
 import os
 import re
@@ -191,6 +192,7 @@ def _produk_dari(data, parsial):
 
 def create_app(config=None):
     app = Flask(__name__)
+    app.logger.setLevel(logging.INFO)
     cfg = {
         "DB_PATH": os.getenv("DB_PATH", str(BASE_DIR / "data" / "katalog.db")),
         "APP_ENV": os.getenv("APP_ENV", "development"),
