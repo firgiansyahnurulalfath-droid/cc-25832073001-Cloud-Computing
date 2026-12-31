@@ -1,0 +1,7 @@
+Salinan teks output terminal dari percakapan (bukan tangkapan layar).
+
+Thu Dec 31 16:04:21 WIB 2026
+admin publik: 403
+
+Uji SSH 30-12-2026:
+ssh ke 20.92.76.50 port 22: Connection timed out
